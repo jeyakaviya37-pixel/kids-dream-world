@@ -1,11 +1,20 @@
+
 name: Kids Dream World
 
 on:
   workflow_dispatch:
 
 jobs:
-  welcome:
+  youtube:
     runs-on: ubuntu-latest
+
     steps:
       - name: Welcome
-        run: echo "Kids Dream World is ready!"
+        run: echo "Kids Dream World automation started!"
+
+      - name: Check Python
+        run: python --version
+
+      - name: Finish
+        run: echo "Workflow completed successfully!"
+        
